@@ -1,0 +1,72 @@
+:root {
+  --hv-accent: #22d3ee;
+  --hv-accent-dim: rgba(34, 211, 238, 0.14);
+  --hv-border: rgba(255, 255, 255, 0.12);
+}
+
+.hv-accent {
+  color: var(--hv-accent);
+}
+
+.btn-hv {
+  --bs-btn-color: #06131a;
+  --bs-btn-bg: var(--hv-accent);
+  --bs-btn-border-color: var(--hv-accent);
+  --bs-btn-hover-color: #041016;
+  --bs-btn-hover-bg: #67e8f9;
+  --bs-btn-hover-border-color: #67e8f9;
+  --bs-btn-active-bg: #06b6d4;
+  --bs-btn-active-border-color: #06b6d4;
+  font-weight: 600;
+}
+
+.hv-hero {
+  background: radial-gradient(circle at top right, rgba(34, 211, 238, 0.14), transparent 55%),
+              linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent);
+  border-bottom: 1px solid var(--hv-border);
+}
+
+.hv-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.82rem;
+  word-break: break-word;
+}
+
+.hv-card {
+  border-color: var(--hv-border);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.hv-card:hover {
+  border-color: rgba(34, 211, 238, 0.5);
+  transform: translateY(-1px);
+}
+
+.hv-sticky-controls {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background-color: rgba(33, 37, 41, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--hv-border);
+}
+
+.hv-cat-pill.active {
+  background-color: var(--hv-accent) !important;
+  color: #06131a !important;
+  border-color: var(--hv-accent) !important;
+  font-weight: 600;
+}
+
+.hv-section-title {
+  border-left: 3px solid var(--hv-accent);
+  padding-left: 0.75rem;
+}
+
+.hv-badge-displays   { background-color: #0e7490; color: #ecfeff; }
+.hv-badge-general    { background-color: #475569; color: #f8fafc; }
+.hv-badge-pickups    { background-color: #15803d; color: #f0fdf4; }
+.hv-badge-objectives { background-color: #b45309; color: #fffbeb; }
+.hv-badge-triggers   { background-color: #6d28d9; color: #f5f3ff; }
+.hv-badge-vehicles   { background-color: #b91c1c; color: #fef2f2; }
+.hv-badge-navigation { background-color: #0369a1; color: #f0f9ff; }
